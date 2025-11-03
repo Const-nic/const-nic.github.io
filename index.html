@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pägina de Chilco">
+  <meta name="author" content="Conie Ormazábal">
+
+  <title>taller diseño web</title>
+
+  <!--Enlace al CSS-->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+  <header>
+    <h1>Chilco Diseño</h1>
+    <p class="titulo">Fabricación de muebles y diseños de interiores</p>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01"
+          aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+          <a class="navbar-propio" href="#">Área Diseño</a>
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="#">Línea kids</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Muebles</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Decoración</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Escriba aquí" aria-label="Search" />
+            <button class="btn btn-outline-success" type="submit">Buscar</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="principal">
+    <h4>PRODUCTOS</h4>
+        <div id="carouselExample" class="carousel slide">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.C1lKF_5KEzDRb0KsNc6O7QHaHa?w=800&h=800&rs=1&pid=ImgDetMain&o=7&rm=3" class="d-block w-100" alt="mubles niño 2">
+        </div>
+        <div class="carousel-item">
+          <img src="https://i.etsystatic.com/25672883/r/il/6c921a/5830179331/il_600x600.5830179331_ag3c.jpg" class="d-block w-100" alt="mesa niño">
+        </div>
+        <div class="carousel-item">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.OQttDHg4xsG4xdSaan84LQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="d-block w-100" alt="imagen cama">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <div class="container text-center">
+      <div class="row aling-items-start">
+    <p>parrafo</p>
+
+    <form class="comentario">
+
+      <p>DEJA TU COMENTARIO</p>
+      <input type="password" id="mensaje" placeholder="escriba aquí">
+      <button id="btnenviar">enviar</button>
+    </form>
+  </main>
+
+
+<footer>
+    <p>Pie de página</p>
+    <i class="bi bi-whatsapp"></i>
+    <p class="fecha"> 06-10-25</p>
+  </footer>
+  <script src="scripts.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
